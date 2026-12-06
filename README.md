@@ -11,6 +11,22 @@ Clean, responsive, single-page [Hugo](https://gohugo.io/) website theme.
 Promo image which may be a bit outdated:<br/>
 ![Screenshot Hugo Scroll Theme](https://raw.githubusercontent.com/zjedi/hugo-scroll/master/images/tn.png)
 
+## Building wheresmyenema.com
+
+This fork is the site. `hugo.toml` and `content/` sit at the repo root, and the theme files stay where they are (`layouts/`, `assets/`, `static/`).
+
+You need **Hugo extended** (v0.165.0 or newer) and **Dart Sass** on your `$PATH`. CI and deploy pin Hugo extended **0.171.1** and Dart Sass **1.108.2**.
+
+From the repo root:
+
+```cli
+hugo --minify
+```
+
+That writes the site to `public/`. Deploy that directory.
+
+A push to `master` (or a manual run of the Deploy workflow) builds the site and force-pushes `public/` to the `deploy` branch. The server pulls that branch.
+
 ## ⭐ Feature highlights
 
 - Responsive to screen size/shape

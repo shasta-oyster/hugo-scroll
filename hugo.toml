@@ -1,0 +1,24 @@
+baseURL = "https://wheresmyenema.com/"
+title = "where's my enema?"
+
+# One page. The homepage sections live in a headless bundle, not as their own URLs.
+disableKinds = ["section", "taxonomy", "term", "rss", "robotsTXT"]
+
+[params]
+  title = "where's my enema?"
+  description = "Lost: one perfectly ordinary enema. Last seen on the bathroom shelf. Reward if returned."
+  favicon = "images/favicon.svg"
+  # Social preview. The file is in static/ so the URL resolves as-is.
+  images = ["images/cover.png"]
+  copyright = "Reward still offered."
+  # The theme's credit line links to themes.gohugo.io. Leave it off.
+  hidedesignbyline = true
+  language_menu = false
+  title_guard = false
+  # Flat poster art, not a photograph.
+  image_options = "webp q90 lanczos drawing"
+  invertSectionColors = false
+
+  [params.footer]
+    showContactIcons = false
+    showFooterLinks = false
